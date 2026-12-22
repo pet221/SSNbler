@@ -4,6 +4,7 @@ export(accum_edges)
 export(afv_edges)
 export(afv_sites)
 export(copy_streams_to_temp)
+export(generate_predpts)
 export(lines_to_lsn)
 export(sites_to_lsn)
 export(ssn_assemble)
@@ -11,63 +12,78 @@ export(ssn_check)
 export(updist_edges)
 export(updist_sites)
 import(foreach)
-importFrom(RSQLite,SQLite)
-importFrom(RSQLite,dbConnect)
-importFrom(RSQLite,dbDisconnect)
-importFrom(RSQLite,dbExistsTable)
-importFrom(RSQLite,dbListTables)
-importFrom(RSQLite,dbReadTable)
-importFrom(RSQLite,dbRemoveTable)
-importFrom(RSQLite,dbWriteTable)
-importFrom(SSN2,copy_lsn_to_temp)
-importFrom(SSN2,create_netgeom)
-importFrom(SSN2,ssn_get_netgeom)
-importFrom(SSN2,ssn_import)
+importFrom(RSQLite,
+  SQLite,
+  dbConnect,
+  dbDisconnect,
+  dbExistsTable,
+  dbListTables,
+  dbReadTable,
+  dbRemoveTable,
+  dbWriteTable
+)
+importFrom(SSN2,
+  copy_lsn_to_temp,
+  create_netgeom,
+  ssn_get_netgeom,
+  ssn_import
+)
 importFrom(doParallel,registerDoParallel)
-importFrom(dplyr,distinct)
-importFrom(dplyr,left_join)
-importFrom(dplyr,pull)
-importFrom(igraph,decompose)
-importFrom(igraph,graph_from_data_frame)
-importFrom(igraph,reverse_edges)
-importFrom(igraph,shortest_paths)
-importFrom(igraph,subcomponent)
-importFrom(igraph,vertex_attr)
-importFrom(parallel,detectCores)
-importFrom(parallel,makeCluster)
-importFrom(parallel,stopCluster)
+importFrom(dplyr,
+  distinct,
+  left_join,
+  pull
+)
+importFrom(igraph,
+  decompose,
+  graph_from_data_frame,
+  reverse_edges,
+  shortest_paths,
+  subcomponent,
+  vertex_attr
+)
+importFrom(parallel,
+  detectCores,
+  makeCluster,
+  stopCluster
+)
 importFrom(pdist,pdist)
-importFrom(sf,"st_crs<-")
-importFrom(sf,"st_geometry<-")
-importFrom(sf,st_agr)
-importFrom(sf,st_as_sf)
-importFrom(sf,st_as_text)
-importFrom(sf,st_buffer)
-importFrom(sf,st_cast)
-importFrom(sf,st_coordinates)
-importFrom(sf,st_crosses)
-importFrom(sf,st_crs)
-importFrom(sf,st_drop_geometry)
-importFrom(sf,st_equals)
-importFrom(sf,st_geometry)
-importFrom(sf,st_geometry_type)
-importFrom(sf,st_intersection)
-importFrom(sf,st_intersects)
-importFrom(sf,st_is_empty)
-importFrom(sf,st_is_longlat)
-importFrom(sf,st_join)
-importFrom(sf,st_length)
-importFrom(sf,st_line_sample)
-importFrom(sf,st_linestring)
-importFrom(sf,st_nearest_feature)
-importFrom(sf,st_nearest_points)
-importFrom(sf,st_read)
-importFrom(sf,st_sfc)
-importFrom(sf,st_write)
-importFrom(sf,st_zm)
-importFrom(sf,write_sf)
+importFrom(sf,
+  "st_crs<-",
+  "st_geometry<-",
+  st_agr,
+  st_as_sf,
+  st_as_text,
+  st_buffer,
+  st_cast,
+  st_coordinates,
+  st_crosses,
+  st_crs,
+  st_drop_geometry,
+  st_equals,
+  st_geometry,
+  st_geometry_type,
+  st_intersection,
+  st_intersects,
+  st_is_empty,
+  st_is_longlat,
+  st_join,
+  st_length,
+  st_line_sample,
+  st_linestring,
+  st_nearest_feature,
+  st_nearest_points,
+  st_read,
+  st_sf,
+  st_sfc,
+  st_write,
+  st_zm,
+  write_sf
+)
 importFrom(stats,filter)
-importFrom(utils,read.csv)
-importFrom(utils,read.table)
-importFrom(utils,write.table)
+importFrom(utils,
+  read.csv,
+  read.table,
+  write.table
+)
 importFrom(withr,local_dir)
