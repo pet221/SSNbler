@@ -11,8 +11,8 @@
 #'   such as n, type, and sample.
 #' @details This function is a wrapper for \code{sf::st_line_sample()}.
 #'   All edge attributes are copied except for rid, ratio, snapdist, fid, upDist,
-#'   pid, locID, and netID. Point-level covariates.
-#'   Prediction locations must then be into the landscape network using
+#'   pid, locID, and netID.
+#'   Prediction locations must then be incorporated into the landscape network using
 #'   \code{\link{sites_to_lsn}}, then \code{\link{updist_sites}},
 #'   \code{\link{afv_sites}}, and \code{\link{ssn_assemble}}, as for other
 #'   prediction datasets.
